@@ -1,5 +1,10 @@
 package com.arthur.herancaEx;
 
+/**
+ * No Modelo de Heranca OO , a Classe Conta seria considerada
+ * a classe pai , pois define metodos e atributos , ela tem um comportamento
+ * a ser herdado.
+*/
 public class Conta {
 
     private double saldo;
