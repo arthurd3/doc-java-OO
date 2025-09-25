@@ -23,10 +23,6 @@ public abstract class Animal {
         System.out.println("O grande Animal " + this.nome + " esta dormindo...");
     }
 
-    public void sound(){
-        System.out.println(" O Animal " + this.nome + " gerou um grande barulho!!!");
-    }
-
     public String getNome() {
         return nome;
     }
