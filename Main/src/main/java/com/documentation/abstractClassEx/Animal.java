@@ -1,4 +1,4 @@
-package com.arthur.abstractEx;
+package com.documentation.abstractClassEx;
 
 /**
  * Classes abstratas não podem ser instanciadas, como já dito, elas servem apenas para que outras classes

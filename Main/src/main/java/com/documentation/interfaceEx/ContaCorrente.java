@@ -1,4 +1,4 @@
-package com.arthur.interfaceEx;
+package com.documentation.interfaceEx;
 
 import java.util.List;
 

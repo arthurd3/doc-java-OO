@@ -1,8 +1,8 @@
-package com.arthur;
+package com.documentation;
 
-import com.arthur.herancaEx.Conta;
-import com.arthur.herancaEx.ContaCorrente;
-import com.arthur.herancaEx.ContaPoupanca;
+import com.documentation.herancaEx.Conta;
+import com.documentation.herancaEx.ContaCorrente;
+import com.documentation.herancaEx.ContaPoupanca;
 
 /**
  * E possivel instanciar Classes Pai.

@@ -1,4 +1,4 @@
-package com.arthur.herancaEx;
+package com.documentation.herancaEx;
 
 /**
  * No Modelo de Heranca OO , a Classe Conta seria considerada

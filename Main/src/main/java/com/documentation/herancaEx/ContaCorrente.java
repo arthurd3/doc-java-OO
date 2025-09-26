@@ -1,4 +1,4 @@
-package com.arthur.herancaEx;
+package com.documentation.herancaEx;
 
 /**
  * Filhos da classe Conta extendendo e adquirindo todos os metodos

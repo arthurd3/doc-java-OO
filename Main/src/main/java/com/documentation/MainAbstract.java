@@ -1,8 +1,8 @@
-package com.arthur;
+package com.documentation;
 
-import com.arthur.abstractEx.Animal;
-import com.arthur.abstractEx.Dog;
-import com.arthur.abstractEx.Dragon;
+import com.documentation.abstractClassEx.Animal;
+import com.documentation.abstractClassEx.Dog;
+import com.documentation.abstractClassEx.Dragon;
 
 public class MainAbstract {
 

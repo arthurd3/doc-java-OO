@@ -1,4 +1,4 @@
-package com.arthur.abstractEx;
+package com.documentation.abstractClassEx;
 
 /**
  * Nao e preciso implicitamente declarar o atributo name , pois

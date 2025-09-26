@@ -1,4 +1,4 @@
-package com.arthur.abstractEx;
+package com.documentation.abstractClassEx;
 
 public class Dragon extends Animal {
 

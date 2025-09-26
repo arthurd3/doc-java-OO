@@ -1,7 +1,7 @@
-package com.arthur;
+package com.documentation;
 
-import com.arthur.polymorphismEx.Conta;
-import com.arthur.polymorphismEx.ContaCorrente;
+import com.documentation.polymorphismEx.Conta;
+import com.documentation.polymorphismEx.ContaCorrente;
 
 public class MainPolymorphism {
 
